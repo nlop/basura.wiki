@@ -1,1 +1,1 @@
-Welcome to the basura wiki!
+Wiki para el proyecto 'Basura'
