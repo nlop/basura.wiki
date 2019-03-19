@@ -26,5 +26,5 @@
 |Prioridad|Que tanto impacto o que tanta necesidad tiene el caso de uso para el usuario o el negocio. Los valores que puede tener son: **Alta/Baja/Mediana**|
 |Casos de prueba|Recomendaciones sobre las pruebas que se  podrían realizar al caso de uso|
 |Issues|Problemas que se tengan para especificar el requerimiento funcional. Problemas con el cliente que impidan especificar el caso de uso|
-|Asumptions|Cosas que se han por hecho para que el caso de uso funcione como se encuentra diseñado. Se utilizan en caso de que halla problemas sin resolver y se tenga que formular el caso de uso|
+|Asumptions|Cosas que se dan por hecho para que el caso de uso funcione como se encuentra diseñado. Se utilizan en caso de que halla problemas sin resolver y se tenga que formular el caso de uso|
 |Observaciones|Descripciones adicionales sobre el caso de uso. Notas que tenga el supervisor del caso de uso sobre la redacción del caso de uso|
